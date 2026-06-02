@@ -1,0 +1,38 @@
+# API keys and secrets
+.env
+
+# Input data (user-provided, not part of the codebase)
+input/*
+!input/.gitkeep
+
+# Downloaded PDFs (large binary output)
+output/*
+!output/.gitkeep
+
+# Runtime log (machine-generated)
+log/*
+!log/.gitkeep
+
+# Legacy root-level data files
+elsevier-doi.csv
+elsevier-doi.xlsx
+
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
